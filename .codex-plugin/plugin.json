@@ -1,0 +1,22 @@
+{
+  "name": "mpt-skills",
+  "description": "Receitas prontas para o Marketing Para Todos: conectar o MCP, montar o calendário do mês, criar posts de notícia, reaproveitar artigos, revisar a semana, ajustar a voz da marca e limpar rascunhos. Todas criam somente rascunhos.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Marketing Para Todos",
+    "url": "https://marketingparatodos.com.br"
+  },
+  "homepage": "https://marketingparatodos.com.br",
+  "license": "UNLICENSED",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Marketing Para Todos",
+    "shortDescription": "Receitas de social media e blog que criam somente rascunhos",
+    "longDescription": "Conecta o agente ao MCP do Marketing Para Todos e traz receitas prontas para montar o calendário do mês, criar posts de notícia, reaproveitar artigos, revisar a semana, ajustar a voz da marca e limpar rascunhos. Nada é publicado nem agendado pelo agente: isso é feito por uma pessoa no app.",
+    "developerName": "Marketing Para Todos",
+    "category": "Marketing",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://marketingparatodos.com.br"
+  }
+}

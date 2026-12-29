@@ -1,0 +1,12 @@
+{
+  "name": "mpt-skills",
+  "description": "Receitas prontas para o Marketing Para Todos: conectar o MCP, montar o calendário do mês, criar posts de notícia, reaproveitar artigos, revisar a semana, ajustar a voz da marca e limpar rascunhos. Todas criam somente rascunhos.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Marketing Para Todos",
+    "url": "https://marketingparatodos.com.br"
+  },
+  "homepage": "https://marketingparatodos.com.br",
+  "license": "UNLICENSED",
+  "skills": "./skills/"
+}

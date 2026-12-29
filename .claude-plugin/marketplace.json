@@ -1,0 +1,18 @@
+{
+  "name": "marketing-para-todos",
+  "owner": {
+    "name": "Marketing Para Todos",
+    "url": "https://marketingparatodos.com.br"
+  },
+  "metadata": {
+    "description": "Skills de social media e blog para o Marketing Para Todos, com conexão ao MCP remoto e receitas que criam somente rascunhos.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "mpt-skills",
+      "description": "Conecta ao MCP do Marketing Para Todos e traz receitas para calendário mensal, post de notícia, reaproveitamento de artigo, revisão semanal, voz da marca e limpeza de rascunhos. Nunca agenda nem publica.",
+      "source": "./"
+    }
+  ]
+}
