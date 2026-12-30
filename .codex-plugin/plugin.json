@@ -16,7 +16,12 @@
     "longDescription": "Conecta o agente ao MCP do Marketing Para Todos e traz receitas prontas para montar o calendário do mês, criar posts de notícia, reaproveitar artigos, revisar a semana, ajustar a voz da marca e limpar rascunhos. Nada é publicado nem agendado pelo agente: isso é feito por uma pessoa no app.",
     "developerName": "Marketing Para Todos",
     "category": "Marketing",
-    "capabilities": ["Interactive", "Write"],
-    "websiteURL": "https://marketingparatodos.com.br"
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://marketingparatodos.com.br",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
   }
 }
