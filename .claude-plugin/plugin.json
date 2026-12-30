@@ -7,6 +7,6 @@
     "url": "https://marketingparatodos.com.br"
   },
   "homepage": "https://marketingparatodos.com.br",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "skills": "./skills/"
 }
