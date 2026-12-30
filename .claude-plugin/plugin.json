@@ -1,12 +1,26 @@
 {
   "name": "mpt-skills",
-  "description": "Receitas prontas para o Marketing Para Todos: conectar o MCP, montar o calendário do mês, criar posts de notícia, reaproveitar artigos, revisar a semana, ajustar a voz da marca e limpar rascunhos. Todas criam somente rascunhos.",
-  "version": "0.1.0",
+  "displayName": "Marketing Para Todos",
+  "description": "Create social media and blog drafts in Marketing Para Todos: content calendars, news posts, carousels, Reels scripts and weekly reviews.",
+  "version": "0.1.1",
   "author": {
     "name": "Marketing Para Todos",
     "url": "https://marketingparatodos.com.br"
   },
   "homepage": "https://marketingparatodos.com.br",
+  "repository": "https://github.com/hpjrvs/mpt-skills",
   "license": "MIT",
+  "keywords": [
+    "marketing",
+    "social-media",
+    "content",
+    "blog",
+    "agent-skills"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://github.com/hpjrvs/mpt-skills/blob/main/README.md",
+  "supportUrl": "https://github.com/hpjrvs/mpt-skills/issues",
+  "privacyPolicyUrl": "https://marketingparatodos.com.br/privacidade",
+  "termsOfServiceUrl": "https://marketingparatodos.com.br/termos",
   "skills": "./skills/"
 }

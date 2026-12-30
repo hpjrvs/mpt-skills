@@ -1,7 +1,7 @@
 ---
 name: mpt-revisao-semanal
-description: Faz a revisão semanal de desempenho dos posts no Marketing Para Todos (MPT) em linguagem simples, com o que funcionou e três sugestões para a próxima semana. Use quando o usuário pedir "revisão da semana", "como foram os posts", "métricas", "relatório semanal" ou "o que melhorar".
-license: UNLICENSED
+description: "Summarizes the weekly performance of posts in Marketing Para Todos (MPT) in plain language, covering what worked and three suggestions for next week. Use when the user asks for a weekly review, metrics or a results report (revisão da semana, métricas, relatório)."
+license: MIT
 ---
 
 # Revisão semanal

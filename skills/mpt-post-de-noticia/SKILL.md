@@ -1,7 +1,7 @@
 ---
 name: mpt-post-de-noticia
-description: Cria um rascunho de post no Marketing Para Todos (MPT) a partir de uma notícia, link ou pauta do dia. Use quando o usuário colar o link de uma notícia, pedir "post de notícia", "notícia do dia", "pauta do dia" ou "comentar essa matéria".
-license: UNLICENSED
+description: "Creates a post draft in Marketing Para Todos (MPT) from a news item or the daily topic list. Use when the user pastes a news link or asks for a news post (post de notícia, notícia do dia, pauta do dia)."
+license: MIT
 ---
 
 # Post a partir de uma notícia

@@ -1,7 +1,7 @@
 ---
 name: mpt-conectar
-description: Conecta o agente ao MCP do Marketing Para Todos (MPT) e confere se está tudo certo. Use quando o usuário disser "instale as skills do MPT", "conectar ao Marketing Para Todos", "as ferramentas marketing_ não aparecem", erro 401, OAuth, chave de agente ou "o que posso fazer com o MPT".
-license: UNLICENSED
+description: "Connects the agent to the Marketing Para Todos (MPT) MCP server and checks that everything works. Use when the user wants to install MPT skills, connect to Marketing Para Todos, fix a 401 error or missing tools, or ask what they can do (instalar as skills do MPT, conectar ao Marketing Para Todos)."
+license: MIT
 ---
 
 # Conectar ao Marketing Para Todos
@@ -15,10 +15,7 @@ Receita para ligar o agente ao MCP remoto do MPT e conferir a conexão. O servid
    - Claude Code: `claude mcp add --transport http marketing-para-todos https://marketingparatodos.com.br/api/mcp`, depois `/mcp` e escolher autenticar (abre o navegador).
    - Codex: `codex mcp add marketing-para-todos --url https://marketingparatodos.com.br/api/mcp`, depois `codex mcp login marketing-para-todos`.
    - Claude (app web ou desktop) e ChatGPT: Configurações, Conectores, adicionar conector personalizado com o endereço acima e autorizar por OAuth.
-3. Alternativa com chave de agente (criada no app, em Agentes externos). A chave fica em variável de ambiente `MPT_API_KEY`, nunca colada no chat.
-   - Claude Code: `claude mcp add --transport http marketing-para-todos https://marketingparatodos.com.br/api/mcp --header "Authorization: Bearer ${MPT_API_KEY}"`.
-   - Codex: `codex mcp add marketing-para-todos --url https://marketingparatodos.com.br/api/mcp --bearer-token-env-var MPT_API_KEY`.
-   Depois de conectar, peça ao usuário para reiniciar a sessão se as ferramentas não aparecerem.
+3. Depois de conectar, peça ao usuário para reiniciar a sessão se as ferramentas não aparecerem. Se der erro 401, a autorização expirou: peça para autenticar de novo pelo OAuth. Nunca peça senha nem chave para resolver.
 4. Confira com `marketing_workspace_summary` (empresa, marca, canais, fila) e `marketing_list_channels`. Avise qualquer canal com `connectionStatus` igual a `needs_reconnect` (não publica até uma pessoa reconectar no app) ou `expiring`.
 5. Leia `marketing_brand_profile` e resuma em poucas linhas o tom de voz e o público.
 6. Diga quais receitas dá para usar, conforme as ferramentas visíveis (as ferramentas aparecem de acordo com os escopos da conexão):
@@ -36,7 +33,7 @@ Receita para ligar o agente ao MCP remoto do MPT e conferir a conexão. O servid
 
 ## Regra: somente rascunhos
 
-Todas as receitas do MPT criam SOMENTE RASCUNHOS. O agente nunca publica, agenda, aprova, pede publicação ou agendamento, nem decide pedidos. Ferramentas proibidas nesta skill:
+Nenhuma receita do MPT publica, agenda ou aprova: as que escrevem criam SOMENTE RASCUNHOS (ou ideias), esta skill e a revisão semanal apenas leem dados, e a limpeza só move rascunhos para a lixeira com confirmação explícita. O agente nunca publica, agenda, aprova, pede publicação ou agendamento, nem decide pedidos. Ferramentas proibidas nesta skill:
 
 `marketing_publish_post`, `marketing_schedule_post`, `marketing_request_publish_post`, `marketing_request_schedule_post`, `marketing_request_retry_post`, `marketing_request_update_scheduled_post`, `marketing_request_cancel_scheduled_post`, `marketing_request_replace_scheduled_post`, `marketing_publish_article`, `marketing_schedule_article`, `marketing_request_publish_article`, `marketing_request_schedule_article`, `marketing_decide_action_request`, `marketing_decide_plan_task`.
 

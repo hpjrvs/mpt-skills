@@ -1,7 +1,7 @@
 ---
 name: mpt-limpar-rascunhos
-description: Limpa rascunhos antigos, duplicados e posts com falha no Marketing Para Todos (MPT), mandando para a lixeira só com confirmação explícita. Use quando o usuário pedir "limpar rascunhos", "organizar posts", "apagar duplicados", "excluir falhas" ou "esvaziar a fila de rascunhos".
-license: UNLICENSED
+description: "Cleans up old, duplicate and failed drafts in Marketing Para Todos (MPT), moving them to the trash only after explicit confirmation. Use when the user asks to clean up drafts, delete duplicates or remove failed posts (limpar rascunhos, apagar duplicados)."
+license: MIT
 ---
 
 # Limpar rascunhos

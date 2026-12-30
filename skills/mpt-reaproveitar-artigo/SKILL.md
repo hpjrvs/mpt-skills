@@ -1,7 +1,7 @@
 ---
 name: mpt-reaproveitar-artigo
-description: Transforma um artigo do blog ou um texto/link em rascunho de carrossel e em roteiro de Reels no Marketing Para Todos (MPT). Use quando o usuário pedir "reaproveitar artigo", "virar carrossel", "roteiro de Reels", "transformar o blog em posts" ou "repurpose".
-license: UNLICENSED
+description: "Turns a blog article, text or link into a carousel draft and a Reels script in Marketing Para Todos (MPT). Use when the user asks to repurpose an article or create a carousel or Reels script (reaproveitar artigo, virar carrossel, roteiro de Reels)."
+license: MIT
 ---
 
 # Reaproveitar um artigo em carrossel e Reels

@@ -1,7 +1,7 @@
 ---
 name: mpt-calendario-mensal
-description: Monta o calendário de conteúdo do mês no Marketing Para Todos (MPT) e cria os posts como rascunhos. Use quando o usuário pedir "calendário do mês", "plano de conteúdo mensal", "grade de posts", "pauta do mês", datas sazonais ou "o que postar este mês".
-license: UNLICENSED
+description: "Builds the monthly content calendar in Marketing Para Todos (MPT) and creates the posts as drafts. Use when the user asks for a monthly calendar, content plan or seasonal post ideas (calendário do mês, plano de conteúdo mensal, grade de posts, pauta do mês)."
+license: MIT
 ---
 
 # Calendário mensal de conteúdo

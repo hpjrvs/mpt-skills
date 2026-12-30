@@ -1,6 +1,6 @@
 # Ferramentas do MCP do Marketing Para Todos
 
-Servidor: `https://marketingparatodos.com.br/api/mcp` (Streamable HTTP). Autenticação: OAuth 2.1 com registro dinâmico de cliente (PKCE S256) ou chave de agente em `Authorization: Bearer`. Uma empresa por conexão. As ferramentas que aparecem dependem dos escopos da conexão.
+Servidor: `https://marketingparatodos.com.br/api/mcp` (Streamable HTTP). Autenticação: OAuth 2.1 com registro dinâmico de cliente (PKCE S256). Uma empresa por conexão. As ferramentas que aparecem dependem dos escopos da conexão.
 
 ## Escopos
 

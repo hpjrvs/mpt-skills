@@ -1,27 +1,49 @@
 {
   "name": "mpt-skills",
-  "description": "Receitas prontas para o Marketing Para Todos: conectar o MCP, montar o calendário do mês, criar posts de notícia, reaproveitar artigos, revisar a semana, ajustar a voz da marca e limpar rascunhos. Todas criam somente rascunhos.",
-  "version": "0.1.0",
+  "description": "Create social media and blog drafts in Marketing Para Todos: content calendars, news posts, carousels, Reels scripts and weekly reviews.",
+  "version": "0.1.1",
   "author": {
     "name": "Marketing Para Todos",
     "url": "https://marketingparatodos.com.br"
   },
   "homepage": "https://marketingparatodos.com.br",
+  "repository": "https://github.com/hpjrvs/mpt-skills",
   "license": "MIT",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Marketing Para Todos",
-    "shortDescription": "Receitas de social media e blog que criam somente rascunhos",
-    "longDescription": "Conecta o agente ao MCP do Marketing Para Todos e traz receitas prontas para montar o calendário do mês, criar posts de notícia, reaproveitar artigos, revisar a semana, ajustar a voz da marca e limpar rascunhos. Nada é publicado nem agendado pelo agente: isso é feito por uma pessoa no app.",
+    "shortDescription": "Draft social media posts",
+    "longDescription": "Marketing Para Todos connects your agent to your Marketing Para Todos account and provides seven workflows for small businesses and content teams. Plan a monthly content calendar, turn a news item into a post draft, repurpose an article as a carousel and a Reels script, review weekly performance, propose changes to your brand voice, and clean up duplicate or old drafts. The skills write drafts only and never publish or schedule content; a person does that in the Marketing Para Todos app. Drafts move to the trash only after explicit confirmation. Requires a Marketing Para Todos account, and only a company owner or administrator can authorize the connection. The skill instructions are written in Portuguese.",
     "developerName": "Marketing Para Todos",
-    "category": "Marketing",
+    "category": "Productivity",
     "capabilities": [
-      "Interactive",
-      "Write"
+      "Read brand profile",
+      "Create drafts",
+      "Review content performance"
     ],
     "websiteURL": "https://marketingparatodos.com.br",
+    "supportURL": "https://github.com/hpjrvs/mpt-skills/issues",
+    "privacyPolicyURL": "https://marketingparatodos.com.br/privacidade",
+    "termsOfServiceURL": "https://marketingparatodos.com.br/termos",
+    "defaultPrompt": [
+      "Plan my content calendar for this month.",
+      "Create a draft post from this news item.",
+      "Review my social media performance for this week."
+    ],
     "logo": "./assets/logo.png",
     "composerIcon": "./assets/logo.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "publication": {
+        "translations": {
+          "pt-BR": {
+            "subtitle": "Rascunhos para redes sociais",
+            "description": "O Marketing Para Todos conecta seu agente à sua conta do Marketing Para Todos e traz sete receitas para pequenos negócios e equipes de conteúdo. Monte o calendário de conteúdo do mês, transforme uma notícia em rascunho de post, reaproveite um artigo como carrossel e roteiro de Reels, revise o desempenho da semana, proponha mudanças na voz da marca e limpe rascunhos duplicados ou antigos. As skills trabalham com rascunhos e nunca publicam nem agendam conteúdo; uma pessoa faz isso no app do Marketing Para Todos. Rascunhos só vão para a lixeira após confirmação explícita. Exige uma conta no Marketing Para Todos, e somente o dono ou administrador da empresa pode autorizar a conexão."
+          }
+        }
+      }
+    }
   }
 }

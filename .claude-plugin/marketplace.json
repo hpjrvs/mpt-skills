@@ -5,8 +5,8 @@
     "url": "https://marketingparatodos.com.br"
   },
   "metadata": {
-    "description": "Skills de social media e blog para o Marketing Para Todos, com conexão ao MCP remoto e receitas que criam somente rascunhos.",
-    "version": "0.1.0"
+    "description": "Skills de social media e blog para o Marketing Para Todos, com conexão ao MCP remoto e receitas que criam rascunhos e nunca agendam nem publicam.",
+    "version": "0.1.1"
   },
   "plugins": [
     {

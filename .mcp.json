@@ -1,1 +1,21 @@
-{"mcpServers": {"marketing-para-todos": {"type": "http", "url": "https://marketingparatodos.com.br/api/mcp"}}}
+{
+  "mcpServers": {
+    "marketing-para-todos": {
+      "type": "http",
+      "url": "https://marketingparatodos.com.br/api/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://marketingparatodos.com.br/oauth/authorize",
+            "tokenUrl": "https://marketingparatodos.com.br/api/oauth/token",
+            "registrationUrl": "https://marketingparatodos.com.br/api/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

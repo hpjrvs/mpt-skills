@@ -1,7 +1,7 @@
 ---
 name: mpt-voz-da-marca
-description: Configura e refina a voz da marca (DNA) no Marketing Para Todos (MPT): tom, público, palavras-chave, palavras a evitar e CTAs. Use quando o usuário falar em "voz da marca", "tom de voz", "DNA da marca", "palavras a evitar", "CTA padrão" ou "falas de clientes".
-license: UNLICENSED
+description: "Sets up and refines the brand voice in Marketing Para Todos (MPT): tone, audience, keywords, words to avoid and calls to action. Use when the user mentions brand voice, tone, audience or brand DNA (voz da marca, tom de voz, DNA da marca)."
+license: MIT
 ---
 
 # Voz da marca
