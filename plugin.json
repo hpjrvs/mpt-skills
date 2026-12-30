@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mpt-skills",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Create social media and blog drafts in Marketing Para Todos: content calendars, news posts, carousels, Reels scripts and weekly reviews.",
   "author": {
     "name": "Marketing Para Todos",
